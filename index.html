@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Responsive Webpage</title>
+
+    <style>
+
+        /* ---------- BASIC ---------- */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f4f4;
+        }
+
+
+        /* ---------- HEADER - FLEXBOX ---------- */
+
+        header {
+            background: #222;
+            color: white;
+
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+
+            padding: 20px 8%;
+        }
+
+        .logo {
+            font-size: 25px;
+            font-weight: bold;
+        }
+
+        nav {
+            display: flex;
+            gap: 25px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 16px;
+        }
+
+        nav a:hover {
+            color: #00bcd4;
+        }
+
+
+        /* ---------- HERO - FLEXBOX ---------- */
+
+        .hero {
+            min-height: 400px;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            text-align: center;
+
+            padding: 40px 20px;
+
+            background: linear-gradient(
+                135deg,
+                #00bcd4,
+                #3f51b5
+            );
+
+            color: white;
+        }
+
+        .hero h1 {
+            font-size: 45px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            margin-bottom: 25px;
+        }
+
+        .hero button {
+            padding: 12px 25px;
+
+            border: none;
+            border-radius: 5px;
+
+            background: white;
+            color: #3f51b5;
+
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+
+        /* ---------- SERVICES - GRID ---------- */
+
+        .services {
+            padding: 60px 8%;
+            text-align: center;
+        }
+
+        .services h2 {
+            margin-bottom: 30px;
+            font-size: 32px;
+        }
+
+        .cards {
+            display: grid;
+
+            grid-template-columns:
+                repeat(4, 1fr);
+
+            gap: 25px;
+        }
+
+        .card {
+            background: white;
+
+            padding: 30px 20px;
+
+            border-radius: 10px;
+
+            box-shadow:
+                0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .card h3 {
+            color: #3f51b5;
+            margin-bottom: 10px;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            transition: 0.3s;
+        }
+
+
+        /* ---------- FOOTER ---------- */
+
+        footer {
+            background: #222;
+            color: white;
+
+            text-align: center;
+
+            padding: 20px;
+        }
+
+
+        /* ---------- TABLET ---------- */
+
+        @media (max-width: 900px) {
+
+            .cards {
+                grid-template-columns:
+                    repeat(2, 1fr);
+            }
+
+            .hero h1 {
+                font-size: 38px;
+            }
+        }
+
+
+        /* ---------- MOBILE ---------- */
+
+        @media (max-width: 600px) {
+
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav {
+                flex-direction: column;
+                gap: 10px;
+                text-align: center;
+            }
+
+            .hero {
+                min-height: 350px;
+            }
+
+            .hero h1 {
+                font-size: 30px;
+            }
+
+            .hero p {
+                font-size: 16px;
+            }
+
+            .cards {
+                grid-template-columns: 1fr;
+            }
+
+            .services {
+                padding: 40px 20px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header>
+
+        <div class="logo">
+            MyWebsite
+        </div>
+
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Services</a>
+            <a href="#">Contact</a>
+        </nav>
+
+    </header>
+
+
+    <!-- HERO SECTION -->
+
+    <section class="hero">
+
+        <div>
+
+            <h1>
+                Welcome to My Website
+            </h1>
+
+            <p>
+                Responsive webpage using Flexbox and Grid
+            </p>
+
+            <button>
+                Get Started
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- SERVICES SECTION -->
+
+    <section class="services">
+
+        <h2>
+            Our Services
+        </h2>
+
+        <div class="cards">
+
+            <div class="card">
+
+                <h3>
+                    Web Design
+                </h3>
+
+                <p>
+                    Create modern and attractive websites.
+                </p>
+
+            </div>
+
+
+            <div class="card">
+
+                <h3>
+                    Web Development
+                </h3>
+
+                <p>
+                    Build powerful and responsive websites.
+                </p>
+
+            </div>
+
+
+            <div class="card">
+
+                <h3>
+                    Mobile Design
+                </h3>
+
+                <p>
+                    Websites that work on mobile devices.
+                </p>
+
+            </div>
+
+
+            <div class="card">
+
+                <h3>
+                    Support
+                </h3>
+
+                <p>
+                    Get continuous website support.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>
+            © 2026 MyWebsite | All Rights Reserved
+        </p>
+
+    </footer>
+
+</body>
+</html>
